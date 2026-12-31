@@ -1,0 +1,9 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root { color-scheme: dark; --bg: 2 6 17; --surface: 10 19 36; --ink: 233 238 245; --muted: 154 168 188; --line: 34 52 78; --accent: 0 216 255; --on-accent: 2 6 17; }
+:root[data-theme="light"] { color-scheme: light; --bg: 244 247 251; --surface: 255 255 255; --ink: 10 19 36; --muted: 73 88 110; --line: 208 218 231; --accent: 3 105 161; --on-accent: 255 255 255; }
+body { @apply bg-bg font-sans text-ink antialiased; }
+:focus-visible { @apply outline outline-2 outline-offset-4 outline-accent; }
+@media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; } }
