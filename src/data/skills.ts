@@ -1,6 +1,6 @@
 export const skills = {
-  "Web interfaces": ["HTML", "CSS", "JavaScript", "TypeScript", "React", "Tailwind CSS", "Vite"],
-  "Back end": ["Python", "Flask", "Node.js"],
-  "Motion": ["Framer Motion", "GSAP", "Remotion"],
-  "Workflow": ["GitHub", "Vercel", "Termux", "VS Code", "AI coding assistants"],
+  "Front end": ["React", "HTML", "CSS"],
+  "Back end and data": ["Flask (basic)", "Supabase (basic)", "Database design (basic)"],
+  "How I work": ["Problem solving", "Communication", "Teamwork", "Adaptability", "Willingness to learn"],
+  "Interests": ["Software development", "AI", "Robotics", "Creative projects"],
 };
